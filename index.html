@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#242331">
+  <title>Egg Toggle Switch — HTML & CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1><span>Egg Toggle Switch</span> Using<br>HTML &amp; CSS</h1>
+
+    <section class="demo-frame" aria-label="Egg toggle switch demo">
+      <div class="switch-wrap">
+        <input id="eggSwitch" class="switch-input" type="checkbox" aria-label="Turn egg switch on or off">
+        <label class="egg-switch" for="eggSwitch">
+          <span class="track"></span>
+          <span class="egg" aria-hidden="true">
+            <span class="egg-shell"></span>
+            <span class="egg-white"></span>
+            <span class="yolk"></span>
+            <span class="egg-crack"></span>
+          </span>
+          <span class="spoon" aria-hidden="true"><i></i></span>
+        </label>
+      </div>
+      <p class="state" id="state" aria-live="polite">OFF · Soft-boiled</p>
+
+      <div class="code-grid">
+        <article class="code-window">
+          <div class="window-head"><span class="lights"><i></i><i></i><i></i></span><b>style.css</b></div>
+          <pre><code><span class="pink">@-webkit-keyframes flipper</span> {
+  <span class="num">30%</span> {
+    <span class="cyan">transform</span>: translateX(-4px);
+  }
+  <span class="num">40%</span> {
+    <span class="cyan">transform</span>: translateX(-16px);
+  }
+  <span class="num">50%</span> {
+    <span class="cyan">transform</span>: translateX(-24px);
+  }
+  <span class="num">60%</span> {
+    <span class="cyan">transform</span>: translateX(-32px);
+  }
+  <span class="num">70%</span> {
+    <span class="cyan">transform</span>: translateX(14px);
+  }
+  <span class="num">85%, 100%</span> {
+    <span class="cyan">transform</span>: translateX(60px);
+  }
+  <span class="num">15%, 80%</span> {
+    <span class="cyan">opacity</span>: 1;
+  }
+  <span class="num">95%, 100%</span> {
+    <span class="cyan">opacity</span>: 0;
+  }
+}</code></pre>
+        </article>
+        <article class="code-window">
+          <div class="window-head"><span class="lights"><i></i><i></i><i></i></span><b>style.css</b></div>
+          <pre><code><span class="pink">@keyframes flipper</span> {
+  <span class="num">30%</span> {
+    <span class="cyan">transform</span>: translateX(-4px);
+  }
+  <span class="num">40%</span> {
+    <span class="cyan">transform</span>: translateX(-16px);
+  }
+  <span class="num">50%</span> {
+    <span class="cyan">transform</span>: translateX(-24px);
+  }
+  <span class="num">60%</span> {
+    <span class="cyan">transform</span>: translateX(-32px);
+  }
+  <span class="num">70%</span> {
+    <span class="cyan">transform</span>: translateX(14px);
+  }
+  <span class="num">85%, 100%</span> {
+    <span class="cyan">transform</span>: translateX(60px);
+  }
+  <span class="num">15%, 80%</span> {
+    <span class="cyan">opacity</span>: 1;
+  }
+  <span class="num">95%, 100%</span> {
+    <span class="cyan">opacity</span>: 0;
+  }
+}</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <footer class="creator">
+      <div class="avatar">S</div><span>CODING.STELLA</span>
+      <div class="actions">
+        <button type="button" id="likeBtn" aria-label="Like"><span>♥</span><small>LIKE</small></button>
+        <button type="button" id="saveBtn" aria-label="Save"><span>▮</span><small>SAVE</small></button>
+        <button type="button" id="shareBtn" aria-label="Share"><span>➤</span><small>SHARE</small></button>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
